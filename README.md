@@ -17,7 +17,7 @@
     <th>
       $\color{c49927}\normalsize{\texttt{FIND ME MOSTLY OFFTAB. ON ROBLOX.}}$ <br>
       $\color{c49927}\normalsize{\texttt{FEEL FREE TO CHAT WITH ME. W2I.}}$ <br>
-      $\color{c49927}\normalsize{\texttt{YOU CAN FIND ME AROUND THE HOMESTUCK}}$ <br>
+      $\color{c49927}\normalsize{\texttt{YOU CAN FIND ME AT THE HOMESTUCK}}$ <br>
       $\color{c49927}\normalsize{\texttt{AREA. ( OR HELLVERSE / UT/DR ) }}$ <br>
       $\color{c49927}\normalsize{\texttt{C + H ARE ENCOURAGED. TRUST ME. }}$ <br>
       $\color{c49927}\normalsize{\texttt{MOST PONIES ARE MADE BY ME/GIFTED.}}$ <br>
