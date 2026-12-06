@@ -3,9 +3,9 @@
 <div align="center">
 <img src="https://files.catbox.moe/af98s3.png" alt="Header" width="1000">
 <img src="https://files.catbox.moe/aprktx.png" alt="Divider" width="1000" height="12">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=consumeabel.consumeabel&left_color=Khaki&right_color=LightGoldenrodYellow&left_text=VISITORS;"/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=CGcarcinoGeneticist.CGcarcinoGeneticist&left_color=Khaki&right_color=LightGoldenrodYellow&left_text=VISITORS;"/>
 <img src="https://files.catbox.moe/6sndxj.gif">
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/consumeabel?style=flat&label=FRIENDS;&labelColor=fdf8e1&color=ffffff">
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/CGcarcinoGeneticist?style=flat&label=FRIENDS;&labelColor=fdf8e1&color=ffffff">
 <img src="https://files.catbox.moe/aprktx.png" alt="Divider" width="1000" height="12">
 <img src="https://files.catbox.moe/s1puuf.png" alt="Abel" align="left" width="420">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Ephesis&size=40&duration=1000&pause=&color=E9CD63&center=true&vCenter=true&repeat=false&width=260&height=55&lines=Welcome!!" alt="Typing SVG" /></a> <br>
@@ -15,13 +15,13 @@
   <table>
   <tr>
     <th>
-      $\color{c49927}\normalsize{\texttt{either offtab on roblox or ontab looking}}$ <br>
-      $\color{c49927}\normalsize{\texttt{to chat! i always respond to whispers!}}$ <br>
-      $\color{c49927}\normalsize{\texttt{i hope to become ponytown's abel from hh <33}}$ <br>
-      $\color{c49927}\normalsize{\texttt{usually im around the UTDR or HH area}}$ <br>
-      $\color{c49927}\normalsize{\texttt{sitting as a spamton (DR) or an abel (HH)!}}$ <br>
-      $\color{c49927}\normalsize{\texttt{c + h encouraged! most of my skins by me}}$ <br>
-      $\color{c49927}\normalsize{\texttt{dont ref pls! i don't have a dni!}}$ <br>
+      $\color{c49927}\normalsize{\texttt{FIND ME MOSTLY OFFTAB. ON ROBLOX.}}$ <br>
+      $\color{c49927}\normalsize{\texttt{FEEL FREE TO CHAT WITH ME. W2I.}}$ <br>
+      $\color{c49927}\normalsize{\texttt{YOU CAN FIND ME AROUND THE HOMESTUCK}}$ <br>
+      $\color{c49927}\normalsize{\texttt{AREA. ( OR HELLVERSE / UT/DR ) }}$ <br>
+      $\color{c49927}\normalsize{\texttt{C + H ARE ENCOURAGED. TRUST ME. }}$ <br>
+      $\color{c49927}\normalsize{\texttt{MOST PONIES ARE MADE BY ME/GIFTED.}}$ <br>
+      $\color{c49927}\normalsize{\texttt{NO REFS. MORE INFO AT GUNS LOL.}}$ <br>
     </th>
   </tr>
   </table>
