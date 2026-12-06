@@ -31,7 +31,7 @@
   
 
 [![credit](https://files.catbox.moe/q04fen.png)](https://www.tumblr.com/collinsgraphics16/819803836762963968/karkat-pfp-and-banner-this-is?source=share)
-[![credit](https://files.catbox.moe/q04fen.png)](https://www.tumblr.com/hatoslay/805070119266058240/divider-yellow?source=share)
+[![credit](https://files.catbox.moe/q04fen.png)](https://www.tumblr.com/canihavesodapls/824058458454245377/individual-karkat-sprites?source=share)
 [![credit](https://files.catbox.moe/q04fen.png)](https://oceanfront.neocities.org/graphics/mainpage)
 [![credit](https://files.catbox.moe/q04fen.png)](https://likeymelikeylikeylikey2.neocities.org/misc)
 [![credit](https://files.catbox.moe/q04fen.png)](https://toyhou.se/32315427.my-tiny-pride-flags-v2)
